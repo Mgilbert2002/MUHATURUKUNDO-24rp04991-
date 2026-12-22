@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f4f7f6;
+        color: #333;
+        min-height: 100vh;
+    }
+
+    /* NAVIGATION BAR */
+    .nav {
+        width: 100%;
+        background-color: #123b2d;
+        padding: 20px 35px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    }
+
+    .nav a {
+        text-decoration: none;
+        color: white;
+        text-transform: capitalize;
+        font-size: 16px;
+        font-weight: 600;
+        padding: 12px 18px;
+        border-radius: 6px;
+        transition: 0.3s;
+    }
+
+    .nav a:hover {
+        background-color: #26835b;
+        color: white;
+    }
+
+    /* FORM CONTAINER */
+    fieldset {
+        width: 85%;
+        max-width: 850px;
+        margin: 45px auto;
+        padding: 30px;
+        background-color: white;
+        border: 2px solid #176b43;
+        border-radius: 12px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    }
+
+    /* FORM TITLE */
+    legend {
+        padding: 10px 18px;
+        color: #176b43;
+        font-size: 25px;
+        font-weight: bold;
+        text-transform: uppercase;
+        background-color: white;
+        border-radius: 6px;
+    }
+
+    /* FORM */
+    form {
+        margin-top: 20px;
+        width: 100%;
+    }
+
+    .row {
+        display: flex;
+        gap: 25px;
+        margin-bottom: 20px;
+    }
+
+    .col {
+        flex: 1;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* LABELS */
+    label {
+        font-size: 15px;
+        font-weight: bold;
+        text-transform: capitalize;
+        margin-bottom: 8px;
+        color: #333;
+    }
+
+    /* INPUTS */
+    input,
+    select,
+    textarea {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 15px;
+        font-family: Arial, sans-serif;
+        background-color: #fff;
+        outline: none;
+        transition: 0.3s;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+        border-color: #176b43;
+        box-shadow: 0 0 5px rgba(23,107,67,0.25);
+    }
+
+    textarea {
+        resize: vertical;
+    }
+
+    /* SUBMIT BUTTON */
+    button {
+        display: block;
+        width: 200px;
+        padding: 13px;
+        margin: 25px auto 5px;
+        background-color: #176b43;
+        color: white;
+        border: none;
+        border-radius: 7px;
+        font-size: 16px;
+        font-weight: bold;
+        text-transform: capitalize;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background-color: #123b2d;
+        transform: translateY(-2px);
+    }
+
+    /* HOME PAGE HEADING */
+    .container1 {
+        text-align: center;
+        font-size: 35px;
+        font-family: Arial, sans-serif;
+        margin-top: 100px;
+        padding: 20px;
+        color: #333;
+    }
+
+    b {
+        color: #176b43;
+        font-size: inherit;
+        font-family: Arial, sans-serif;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media screen and (max-width: 650px) {
+        .nav {
+            padding: 12px;
+            gap: 5px;
+        }
+
+        .nav a {
+            padding: 10px;
+            font-size: 14px;
+        }
+
+        fieldset {
+            width: 95%;
+            padding: 18px;
+            margin: 30px auto;
+        }
+
+        legend {
+            font-size: 18px;
+        }
+
+        .row {
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        button {
+            width: 100%;
+        }
+
+        .container1 {
+            font-size: 25px;
+            margin-top: 50px;
+        }
+    }
+</style>
+</head>
+<body>

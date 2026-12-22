@@ -1,0 +1,122 @@
+
+<%- include('partials/header') %>
+<%- include('partials/menus') %>
+
+<fieldset>
+    <legend>UPDATE EMPLOYEE INFORMATION</legend>
+
+    <form action="/updateemployee/<%= employee.id %>" method="POST">
+
+        <div class="row">
+            <div class="col">
+                <label>EMPLOYEE CODE</label>
+                <input type="text" name="employeeCode"
+                    value="<%= employee.employeeCode %>"
+                    class="form-control" required>
+            </div>
+
+            <div class="col">
+                <label>FIRST NAME</label>
+                <input type="text" name="fname"
+                    value="<%= employee.fname %>"
+                    class="form-control" required>
+            </div>
+
+            <div class="col">
+                <label>LAST NAME</label>
+                <input type="text" name="lname"
+                    value="<%= employee.lname %>"
+                    class="form-control" required>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <label>GENDER</label>
+                <select name="gender" class="form-control" required>
+                    <option value="Male"
+                        <%= employee.gender === 'Male' ? 'selected' : '' %>>
+                        Male
+                    </option>
+                    <option value="Female"
+                        <%= employee.gender === 'Female' ? 'selected' : '' %>>
+                        Female
+                    </option>
+                </select>
+            </div>
+
+            <div class="col">
+                <label>DATE OF BIRTH</label>
+                <input type="date" name="dateOfBirth"
+                    value="<%= employee.dateOfBirth %>"
+                    class="form-control" required>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <label>EMAIL</label>
+                <input type="email" name="email"
+                    value="<%= employee.email %>"
+                    class="form-control" required>
+            </div>
+
+            <div class="col">
+                <label>PHONE</label>
+                <input type="tel" name="phone"
+                    value="<%= employee.phone %>"
+                    class="form-control" required>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <label>DEPARTMENT</label>
+                <input type="text" name="department"
+                    value="<%= employee.department %>"
+                    class="form-control" required>
+            </div>
+
+            <div class="col">
+                <label>POSITION</label>
+                <input type="text" name="position"
+                    value="<%= employee.position %>"
+                    class="form-control" required>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <label>SALARY (RWF)</label>
+                <input type="number" name="salary"
+                    value="<%= employee.salary %>"
+                    min="0" step="0.01"
+                    class="form-control" required>
+            </div>
+
+            <div class="col">
+                <label>HIRE DATE</label>
+                <input type="date" name="hiredDate"
+                    value="<%= employee.hiredDate %>"
+                    class="form-control" required>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <label>ADDRESS</label>
+                <textarea name="address"
+                    class="form-control"
+                    rows="3" required><%= employee.address %></textarea>
+            </div>
+        </div>
+
+        <br>
+
+        <button type="submit">UPDATE EMPLOYEE</button>
+        <a href="/employees">CANCEL</a>
+
+    </form>
+</fieldset>
+
+<%- include('partials/footer') %>
